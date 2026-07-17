@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Passions - Portfolio Emmanuel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Rend le site responsive -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="Image/Kdesign2.png" alt="Kdesign2">
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="realisations.html">Réalisations</a></li>
+        <li><a href="passions.html" class="active">Passions</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="contact-btns">
+          <a href="mailto:kabwitdesign@gmail.com" class="btn-gmail"><i class="fas fa-envelope"></i> Email</a>
+          <a href="https://wa.me/243993839377" target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        </li>
+      </ul>
+      <div class="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main-passions"> 
+    <section class="passion-section fade-in" style="background-image: url('Image/jeux.jpg');">
+      <div class="passion-content">
+        <h2>Gaming 🎮</h2>
+        <p>Le gaming est pour moi plus qu'un simple loisir : c'est un univers où stratégie et créativité se rencontrent. Chaque partie stimule mon esprit, développe ma réactivité et nourrit mon imagination. Entre adrénaline des jeux d'action et immersion des aventures, le gaming m'inspire et renforce ma persévérance, des qualités que je transpose dans mes projets graphiques.</p>
+      </div>
+    </section>
+
+    <section class="passion-section fade-in" style="background-image: url('Image/sport.jpg');">
+      <div class="passion-content">
+        <h2>Sport 🏀</h2>
+        <p>Le sport est pour moi une source d'énergie et de discipline. Il m'apprend à dépasser mes limites, à garder un esprit combatif et à rester concentré sur mes objectifs. Chaque entraînement renforce ma persévérance et nourrit ma créativité, des qualités que j'applique directement dans mon travail de designer.</p>
+      </div>
+    </section>
+
+    <section class="passion-section fade-in" style="background-image: url('Image/livre.jpg');">
+      <div class="passion-content">
+        <h2>Lecture 📚</h2>
+        <p>La lecture est pour moi une source essentielle d'inspiration. Elle nourrit mon imagination, élargit ma vision et m'aide à développer de nouvelles idées. Qu'il s'agisse de livres sur l'informatique, le business ou le mindset, chaque page renforce ma créativité et enrichit ma manière de concevoir mes projets graphiques.</p>
+      </div>
+    </section>
+
+    <section class="passion-section fade-in" style="background-image: url('Image/musique.jpg');">
+      <div class="passion-content">
+        <h2>Musique 🎵</h2>
+        <p>La musique est mon énergie quotidienne. Le classique m'apporte concentration et sérénité, tandis que le rap français me donne force et motivation. Ces contrastes équilibrent mon univers créatif et nourrissent directement mon inspiration dans le design graphique.</p>
+      </div>
+    </section>
+
+    <section class="passion-section fade-in" style="background-image: url('Image/film.jpg');">
+      <div class="passion-content">
+        <h2>Film 🎬</h2>
+        <p>Les films occupent une place particulière dans mon univers créatif. Qu'il s'agisse de science-fiction, d'action ou de récits empreints de nostalgie, chacun m'apporte une nouvelle manière de voir le monde. La science-fiction stimule mon imagination et m'invite à explorer des univers visuels audacieux, tandis que les films d'action m'inspirent dynamisme et intensité. Les œuvres plus nostalgiques, elles, me rappellent l'importance des émotions et de l'esthétique visuelle dans la transmission d'un message. Le cinéma est pour moi une source constante d'inspiration, qui nourrit mes projets graphiques et m'aide à traduire des histoires en images percutantes.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Emmanuel KABWIT — L'élégance au service du message</p>
+    <div class="footer-links">
+      <a href="mailto:kabwitdesign@gmail.com"><i class="fas fa-envelope"></i></a>
+      <a href="https://wa.me/243993839377" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.instagram.com/k_design_25" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/@k_design_studio4" target="_blank"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </footer>
+
+  <script>
+    const faders = document.querySelectorAll('.fade-in');
+    const options = { threshold: 0.2 };
+
+    const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      });
+    }, options);
+
+    faders.forEach(fader => {
+      appearOnScroll.observe(fader);
+    });
+  </script>
+  <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>

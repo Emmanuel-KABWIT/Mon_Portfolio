@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Services - Portfolio Emmanuel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Rend le site responsive -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="Image/Kdesign2.png" alt="Kdesign2">
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="realisations.html">Réalisations</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="contact-btns">
+          <a href="mailto:kabwitdesign@gmail.com" class="btn-gmail"><i class="fas fa-envelope"></i> Email</a>
+          <a href="https://wa.me/243993839377" target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        </li>
+      </ul>
+      <div class="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+  </header>
+  
+  <main class="main-services">
+    <h1 class="services-title">Mes Services</h1>
+
+    <section class="services-grid">
+      <div class="service-card">
+        <i class="fas fa-pen-nib"></i>
+        <h3>Logo & Identité visuelle</h3>
+        <p>Création de logos modernes et élégants, adaptés à votre marque. 
+          Je propose plusieurs déclinaisons et formats pour une utilisation digitale et print.</p>
+        <span class="price">50-70 $ | Charte : 80-130 $</span>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-image"></i>
+        <h3>Affiches tout formats</h3>
+        <p>Des visuels impactants pour vos événements, concerts, mariages ou campagnes. 
+          Chaque affiche est pensée pour attirer l'attention et transmettre un message fort.</p>
+        <span class="price">Sur papier : 15-20 $ | Sur bâche  : 25-80 $</span>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-id-card"></i>
+        <h3>Flyers & Cartes de visite</h3>
+        <p>Supports pratiques et élégants pour partager vos informations. 
+          Flyers recto/verso prêts à l'impression et cartes de visite professionnelles.</p>
+        <span class="price">Flyer : 30-50 $ | Carte : 25-40 $</span>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-video"></i>
+        <h3>Montage vidéo</h3>
+        <p>Vidéos courtes (1-3 min) dynamiques, avec transitions et musique. 
+          Idéal pour réseaux sociaux, souvenirs ou événements.</p>
+        <span class="price">60-120 $</span>
+      </div>
+    </section>
+
+    <section class="packs-section">
+      <h2 class="packs-title">Packs de lancement</h2>
+      <div class="packs-grid">
+        <div class="pack-card">
+          <h3>Pack Starter</h3>
+          <p>Logo simple + Carte de visite</p>
+          <span class="price">50 $</span>
+        </div>
+        <div class="pack-card">
+          <h3>Pack Pro</h3>
+          <p>Logo + Affiche papier + Flyer</p>
+          <span class="price">80 $</span>
+        </div>
+        <div class="pack-card">
+          <h3>Pack Premium</h3>
+          <p>Logo + Charte graphique + Affiche tout formats + Vidéo</p>
+          <span class="price">170 $</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="bonus-section">
+      <h2 class="bonus-title">Bonus exclusif</h2>
+      <ul>
+        <li>-20% pour les 10 premiers clients</li>
+        <li>Bannière Facebook ou Instagram offerte (Pack Pro & Premium)</li>
+        <li>Livraison rapide + 2 corrections incluses</li>
+      </ul>
+    </section>
+
+    <div class="cta-services">
+      <a href="contact.html" class="cta-btn">Demander un devis</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Emmanuel KABWIT — L'élégance au service du message</p>
+    <div class="footer-links">
+      <a href="mailto:kabwitdesign@gmail.com"><i class="fas fa-envelope"></i></a>
+      <a href="https://wa.me/243993839377" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.instagram.com/k_design_25" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/@k_design_studio4" target="_blank"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </footer>  
+  <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>
